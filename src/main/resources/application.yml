@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: dating
+  datasource:
+    url: jdbc:h2:mem:datingdb;DB_CLOSE_DELAY=-1;MODE=LEGACY
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: 8080
+
+jwt:
+  secret: changeit-changeit-changeit-changeit
+  issuer: dating-backend
+  accessTokenTtlSeconds: 3600
+
+logging:
+  level:
+    org.hibernate.SQL: WARN
+    org.hibernate.orm.jdbc.bind: WARN
