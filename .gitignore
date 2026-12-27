@@ -1,0 +1,43 @@
+# Build output
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+
+# Test / coverage reports (outside target/)
+surefire-reports/
+failsafe-reports/
+*.dump
+*.dumpstream
+*.tmp
+TEST-*.xml
+
+# Temporary / swap files
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+*.rej
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.settings/
+.classpath
+.apt_generated/
+.factorypath
+.sts4-cache/

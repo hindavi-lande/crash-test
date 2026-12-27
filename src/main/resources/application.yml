@@ -25,6 +25,12 @@ jwt:
   issuer: dating-backend
   accessTokenTtlSeconds: 3600
 
+# Temporary HTTP Basic user until the planned JWT auth is implemented.
+app:
+  security:
+    username: demo
+    password: demo-password
+
 logging:
   level:
     org.hibernate.SQL: WARN
