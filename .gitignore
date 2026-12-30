@@ -1,0 +1,34 @@
+# Build output
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Test reports and JVM dumps
+surefire-reports/
+failsafe-reports/
+*.dump
+*.dumpstream
+hs_err_pid*.log
+replay_pid*.log
+
+# IDE metadata
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+nbproject/private/
+
+# Logs and OS temp files
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
